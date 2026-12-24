@@ -663,6 +663,13 @@
         color: var(--primary);
         border-color: var(--primary);
       }
+      @media (max-width: 480px) {
+        .tab-btn {
+          flex: 1 1 auto;
+          padding-left: 0;
+          padding-right: 0;
+        }
+      }
 
       /* ───────────────────────────────────────────
        PROJECT GRID
@@ -1254,7 +1261,7 @@
           </div>
           <div class="stat-divider" aria-hidden="true"></div>
           <div class="stat">
-            <span class="stat-n" id="stat-web">2</span>
+            <span class="stat-n" id="stat-web">3</span>
             <span class="stat-l">Web</span>
           </div>
         </div>
@@ -1286,7 +1293,7 @@
 
       <div class="tabs-row reveal" id="tabsRow">
         <button class="tab-btn active" data-cat="all">
-          전체 <span class="tab-count" id="count-all">9</span>
+          전체 <span class="tab-count" id="count-all">10</span>
         </button>
         <button class="tab-btn" data-cat="unity">
           Unity <span class="tab-count" id="count-unity">3</span>
@@ -1295,7 +1302,7 @@
           AI <span class="tab-count" id="count-ai">4</span>
         </button>
         <button class="tab-btn" data-cat="web">
-          Web <span class="tab-count" id="count-web">2</span>
+          Web <span class="tab-count" id="count-web">3</span>
         </button>
       </div>
 
@@ -1466,6 +1473,18 @@
           links: {
             github: "https://github.com/darkflame265/12_quoridor_ai",
             site: "https://darkflame265.github.io/12_quoridor_ai/",
+          },
+        },
+        {
+          id: "suljari",
+          title: "16_술자리 게임",
+          desc: "휴대폰 한 대로 바로 즐기는 술자리 게임 모음입니다. 만장일치·이어말하기 2종과 점수 모드, 결과 이미지 공유를 지원합니다.",
+          category: "web",
+          date: "2026.12.24",
+          thumbnail: "site_Thumbnail/suljari.png",
+          links: {
+            github: "https://github.com/darkflame265/16_suljari",
+            site: "https://suljari.pages.dev/",
           },
         },
       ];
