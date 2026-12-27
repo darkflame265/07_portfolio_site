@@ -79,7 +79,7 @@ python -m http.server 3000
 | ---------- | ------------------------------------------------------------------------------ |
 | **Unity**  | 흑길동 : 대유쾌 마운틴, WBC Survivor                                           |
 | **Unreal** | 컴퓨터 공학과 교실                                                             |
-| **AI**     | python_theWorldHardestGame, 09_동방홍마향 회피 봇, 04_shooter_game_AI, 05_avoid_game_AI |
+| **AI**     | python_theWorldHardestGame, 동방홍마향 회피 봇, shooter_game_AI, avoid_game_AI |
 | **Web**    | Path Clash                                                                     |
 
 ---
