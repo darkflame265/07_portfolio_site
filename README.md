@@ -79,13 +79,9 @@ python -m http.server 3000
 | ---------- | ------------------------------------------------------------------------------ |
 | **Unity**  | 흑길동 : 대유쾌 마운틴, WBC Survivor                                           |
 | **Unreal** | 컴퓨터 공학과 교실                                                             |
-| **AI**     | python_theWorldHardestGame, 01_Touhou_AI, 04_shooter_game_AI, 05_avoid_game_AI |
+| **AI**     | python_theWorldHardestGame, 09_동방홍마향 회피 봇, 04_shooter_game_AI, 05_avoid_game_AI |
 | **Web**    | Path Clash                                                                     |
-
-# <<<<<<< HEAD
 
 ---
 
 예전 Figma 포트폴리오 주소 : https://yield-jargon-25805462.figma.site/
-
-> > > > > > > 840befc313f5a789603ae7c13f2654bb5ac2966b
