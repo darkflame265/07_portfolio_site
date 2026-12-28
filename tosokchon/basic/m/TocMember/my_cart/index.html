@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko" data-root="/07_portfolio_site/tosokchon/basic/" data-home="/07_portfolio_site/tosokchon/basic/m/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>장바구니 - 마곡사토속촌</title>
+<meta name="description" content="공주 마곡사 입구에서 국산 햇콩으로 청국장, 된장, 간장, 메주를 만드는 마곡사토속촌입니다.">
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/07_portfolio_site/tosokchon/assets/fonts/pretendard/index.css">
+<link rel="stylesheet" href="/07_portfolio_site/tosokchon/assets/fonts/gowun/index.css">
+<link rel="stylesheet" href="/07_portfolio_site/tosokchon/assets/css/shop.css?v=1798457309">
+<script src="/07_portfolio_site/tosokchon/assets/js/shop.js?v=1798457309" defer></script>
+<link rel="stylesheet" href="/07_portfolio_site/tosokchon/assets/demo.css">
+<script src="/07_portfolio_site/tosokchon/assets/demo.js"></script>
+</head>
+<body>
+<div class="demo-bar"><p>개발 중인 시연용 화면입니다. 주문과 저장은 되지 않습니다.</p><span><a href="/07_portfolio_site/tosokchon/basic/m/TocMember/my_cart/" aria-current="true">기본안</a><a href="/07_portfolio_site/tosokchon/improved/m/TocMember/my_cart/">개선안</a></span></div>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="header">
+  <div class="topbar">
+    <ul>
+      <li><b>김기희</b>님</li>
+      <li><form method="post" action="/07_portfolio_site/tosokchon/basic/m/TocMember/logout/"><input type="hidden" name="csrf_test_name" value=""><button>로그아웃</button></form></li>
+      <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMember/regist_mod/">회원정보수정</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMember/my_cart/">장바구니</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMember/my_order/">주문내역조회</a></li>
+    </ul>
+  </div>
+  <div class="mainbar">
+    <a class="logo" href="/07_portfolio_site/tosokchon/basic/m/"><img src="/07_portfolio_site/tosokchon/assets/img/logo.png" width="758" height="154" alt="마곡사토속촌"></a>
+    <nav id="gnb" class="gnb" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMain/intrcn/">토속촌소개</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/basic/m/TocGoods/gList/0/">전체상품</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/basic/m/TocBbs/review/">상품후기</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/basic/m/TocBbs/qna/">고객상담</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/basic/m/TocBbs/tour/">주변관광</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/basic/m/TocBbs/notice/">공지사항</a></li>
+      </ul>
+      <ul class="gnb-member">
+        <li><b>김기희</b>님</li>
+        <li><form method="post" action="/07_portfolio_site/tosokchon/basic/m/TocMember/logout/"><input type="hidden" name="csrf_test_name" value=""><button>로그아웃</button></form></li>
+        <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMember/regist_mod/">회원정보수정</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMember/my_order/">주문내역조회</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <button type="button" class="tool" data-toggle="search" aria-controls="search" aria-expanded="false" aria-label="상품검색">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="9.5"/><path d="m21 21 8 8"/></svg>
+      </button>
+      <a class="tool" href="/07_portfolio_site/tosokchon/basic/m/TocMember/my_cart/" aria-label="장바구니">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 11h22l1.5 15a3 3 0 0 1-3 3h-19a3 3 0 0 1-3-3zM11 14V8a5 5 0 0 1 10 0v6"/></svg>
+        <span class="badge-count" data-cart-count>2</span>
+      </a>
+      <button type="button" class="tool menu-button" data-toggle="gnb" aria-controls="gnb" aria-expanded="false" aria-label="메뉴">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8h24M4 16h24M4 24h24"/></svg>
+      </button>
+    </div>
+  </div>
+  <form id="search" class="search" role="search" action="/07_portfolio_site/tosokchon/basic/m/TocGoods/gList/0/" method="get">
+    <label for="searchValue">상품검색</label>
+    <input id="searchValue" name="searchValue" type="search" maxlength="80" required placeholder="검색할 상품이름을 입력하세요" value="">
+    <button class="btn btn-dark">조회</button>
+  </form>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="wrap page">
+  <h1 class="page-title">장바구니</h1>
+  <p class="field-error" role="alert" data-cart-error hidden>수량을 변경하지 못했습니다. 새로고침한 뒤 다시 시도해 주세요.</p>
+  <div class="cart" data-cart data-shipping="5000">
+    <ul class="cart-lines">
+      <li class="cart-line">
+        <input class="check" type="checkbox" form="order" name="cart_num[]" value="13" data-line="20000" checked aria-label="&#xD1A0;&#xC18D;&#xB41C;&#xC7A5;&#x20;1kg 선택">
+        <a class="cart-photo" href="/07_portfolio_site/tosokchon/basic/m/TocGoods/gList/5/view/13/" tabindex="-1" aria-hidden="true"><img src="/07_portfolio_site/tosokchon/uploads/goods/1220767974_DSC_0047.JPG" alt=""></a>
+        <div class="cart-name"><a href="/07_portfolio_site/tosokchon/basic/m/TocGoods/gList/5/view/13/">토속된장 1kg</a><small>20,000원</small></div>
+        <form class="cart-qty" method="post" data-qty action="/07_portfolio_site/tosokchon/basic/m/TocMember/update_cart/">
+          <input type="hidden" name="csrf_test_name" value="">          <input type="hidden" name="p_num" value="13">
+          <span class="stepper is-small">
+            <button type="button" data-step="-1" aria-label="&#xD1A0;&#xC18D;&#xB41C;&#xC7A5;&#x20;1kg 수량 줄이기" disabled>−</button>
+            <input name="p_ea" type="number" inputmode="numeric" min="1" max="9999" value="1" required aria-label="&#xD1A0;&#xC18D;&#xB41C;&#xC7A5;&#x20;1kg 주문수량">
+            <button type="button" data-step="1" aria-label="&#xD1A0;&#xC18D;&#xB41C;&#xC7A5;&#x20;1kg 수량 늘리기">＋</button>
+          </span>
+          <button class="btn btn-small no-js">변경</button>
+        </form>
+        <b class="cart-total" aria-live="polite">20,000원</b>
+        <form class="cart-delete" method="post" action="/07_portfolio_site/tosokchon/basic/m/TocMember/del_cart/">
+          <input type="hidden" name="csrf_test_name" value="">          <input type="hidden" name="p_num" value="13">
+          <button aria-label="&#xD1A0;&#xC18D;&#xB41C;&#xC7A5;&#x20;1kg 삭제">삭제</button>
+        </form>
+      </li>
+      <li class="cart-line">
+        <input class="check" type="checkbox" form="order" name="cart_num[]" value="5" data-line="4000" checked aria-label="&#xCC0C;&#xAC1C;&#xC6A9;&#xCCAD;&#xAD6D;&#xC7A5;&#x20;200g 선택">
+        <a class="cart-photo" href="/07_portfolio_site/tosokchon/basic/m/TocGoods/gList/4/view/5/" tabindex="-1" aria-hidden="true"><img src="/07_portfolio_site/tosokchon/uploads/goods/1298472413_cj1.jpg" alt=""></a>
+        <div class="cart-name"><a href="/07_portfolio_site/tosokchon/basic/m/TocGoods/gList/4/view/5/">찌개용청국장 200g</a><small>4,000원</small></div>
+        <form class="cart-qty" method="post" data-qty action="/07_portfolio_site/tosokchon/basic/m/TocMember/update_cart/">
+          <input type="hidden" name="csrf_test_name" value="">          <input type="hidden" name="p_num" value="5">
+          <span class="stepper is-small">
+            <button type="button" data-step="-1" aria-label="&#xCC0C;&#xAC1C;&#xC6A9;&#xCCAD;&#xAD6D;&#xC7A5;&#x20;200g 수량 줄이기" disabled>−</button>
+            <input name="p_ea" type="number" inputmode="numeric" min="1" max="9999" value="1" required aria-label="&#xCC0C;&#xAC1C;&#xC6A9;&#xCCAD;&#xAD6D;&#xC7A5;&#x20;200g 주문수량">
+            <button type="button" data-step="1" aria-label="&#xCC0C;&#xAC1C;&#xC6A9;&#xCCAD;&#xAD6D;&#xC7A5;&#x20;200g 수량 늘리기">＋</button>
+          </span>
+          <button class="btn btn-small no-js">변경</button>
+        </form>
+        <b class="cart-total" aria-live="polite">4,000원</b>
+        <form class="cart-delete" method="post" action="/07_portfolio_site/tosokchon/basic/m/TocMember/del_cart/">
+          <input type="hidden" name="csrf_test_name" value="">          <input type="hidden" name="p_num" value="5">
+          <button aria-label="&#xCC0C;&#xAC1C;&#xC6A9;&#xCCAD;&#xAD6D;&#xC7A5;&#x20;200g 삭제">삭제</button>
+        </form>
+      </li>
+    </ul>
+    <form id="order" class="cart-summary" method="post" action="/07_portfolio_site/tosokchon/basic/m/TocMember/my_cart/0/order/">
+      <input type="hidden" name="csrf_test_name" value="">      <dl>
+        <div><dt>상품금액</dt><dd><span data-subtotal>24,000</span>원</dd></div>
+        <div><dt>배송비</dt><dd><span data-fee>5,000</span>원</dd></div>
+        <div class="is-total"><dt>합계</dt><dd><b data-grand>29,000</b>원</dd></div>
+      </dl>
+      <button class="btn btn-dark" data-order>선택 제품 구매하기</button>
+      <a class="btn" href="/07_portfolio_site/tosokchon/basic/m/TocGoods/gList/0/">쇼핑 계속하기</a>
+      <small>제주, 도서/산간지역은 배송료가 추가될 수 있습니다.</small>
+    </form>
+  </div>
+</div>
+</main>
+
+<footer class="footer">
+  <div class="footer-links">
+    <ul>
+      <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMain/intrcn/">회사소개</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMain/lc_contact/">오시는 길</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMain/privacy/"><strong>개인정보처리방침</strong></a></li>
+      <li><a href="/07_portfolio_site/tosokchon/basic/m/TocMain/agreement/">이용약관</a></li>
+      <li><a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=3070582039" target="_blank" rel="noopener">사업자 정보확인</a></li>
+    </ul>
+    <a class="to-top" href="#top">맨 위로 ↑</a>
+  </div>
+  <div class="footer-body">
+    <div>
+      <p class="footer-name">마곡사토속촌</p>
+      <address>
+        대표자 최성철 <i></i> 사업자등록번호 307-05-82039 <i></i> 통신판매업 신고번호 제2008-충남공주-0041호<br>
+        우)32520 충청남도 공주시 사곡면 유구마곡사로 1255 (운암리 548-11)<br>
+        팩스 041-841-5183 <i></i> <a href="mailto:csc610501@naver.com">csc610501@naver.com</a>
+      </address>
+      <p class="copyright">Copyright © 2008 마곡사토속촌. All rights reserved.</p>
+    </div>
+    <dl class="footer-help">
+      <div><dt>고객센터</dt><dd><a class="tel" href="tel:041-841-5181">041-841-5181</a>대량 구매 등 궁금한 점은 언제든지 연락 주세요.</dd></div>
+      <div><dt>입금 안내</dt><dd><b>농협중앙회 000-00-000000(시연용)</b>예금주 최성철(마곡사토속촌)<br>무통장입금 · 신용카드 · 계좌이체</dd></div>
+    </dl>
+    <img class="escrow" src="/07_portfolio_site/tosokchon/assets/img/kcp-escrow.jpg" alt="KCP 에스크로 안전한 전자상거래" loading="lazy">
+  </div>
+</footer>
+</body>
+</html>

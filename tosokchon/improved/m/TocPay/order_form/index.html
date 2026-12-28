@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ko" data-root="/07_portfolio_site/tosokchon/improved/" data-home="/07_portfolio_site/tosokchon/improved/m/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주문서 작성 - 마곡사토속촌</title>
+<meta name="description" content="공주 마곡사 입구에서 국산 햇콩으로 청국장, 된장, 간장, 메주를 만드는 마곡사토속촌입니다.">
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/07_portfolio_site/tosokchon/assets/fonts/pretendard/index.css">
+<link rel="stylesheet" href="/07_portfolio_site/tosokchon/assets/fonts/gowun/index.css">
+<link rel="stylesheet" href="/07_portfolio_site/tosokchon/assets/css/shop.css?v=1798457309">
+<script src="/07_portfolio_site/tosokchon/assets/js/shop.js?v=1798457309" defer></script>
+<link rel="stylesheet" href="/07_portfolio_site/tosokchon/assets/demo.css">
+<script src="/07_portfolio_site/tosokchon/assets/demo.js"></script>
+</head>
+<body>
+<div class="demo-bar"><p>개발 중인 시연용 화면입니다. 주문과 저장은 되지 않습니다.</p><span><a href="/07_portfolio_site/tosokchon/basic/m/TocPay/order_form/">기본안</a><a href="/07_portfolio_site/tosokchon/improved/m/TocPay/order_form/" aria-current="true">개선안</a></span></div>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="header">
+  <div class="topbar">
+    <ul>
+      <li><b>김기희</b>님 <a class="my-point" href="/07_portfolio_site/tosokchon/improved/m/TocMember/my_point/" aria-label="내 포인트 12,000">12,000P</a></li>
+      <li><form method="post" action="/07_portfolio_site/tosokchon/improved/m/TocMember/logout/"><input type="hidden" name="csrf_test_name" value=""><button>로그아웃</button></form></li>
+      <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMember/regist_mod/">회원정보수정</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMember/my_cart/">장바구니</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMember/my_order/">주문내역조회</a></li>
+    </ul>
+  </div>
+  <div class="mainbar">
+    <a class="logo" href="/07_portfolio_site/tosokchon/improved/m/"><img src="/07_portfolio_site/tosokchon/assets/img/logo.png" width="758" height="154" alt="마곡사토속촌"></a>
+    <nav id="gnb" class="gnb" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMain/intrcn/">토속촌소개</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/improved/m/TocGoods/gList/0/">전체상품</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/improved/m/TocBbs/review/">상품후기</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/improved/m/TocBbs/qna/">고객상담</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/improved/m/TocBbs/tour/">주변관광</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/improved/m/TocBbs/notice/">공지사항</a></li>
+      </ul>
+      <ul class="gnb-member">
+        <li><b>김기희</b>님 <a class="my-point" href="/07_portfolio_site/tosokchon/improved/m/TocMember/my_point/" aria-label="내 포인트 12,000">12,000P</a></li>
+        <li><form method="post" action="/07_portfolio_site/tosokchon/improved/m/TocMember/logout/"><input type="hidden" name="csrf_test_name" value=""><button>로그아웃</button></form></li>
+        <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMember/regist_mod/">회원정보수정</a></li>
+        <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMember/my_order/">주문내역조회</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <button type="button" class="tool" data-toggle="search" aria-controls="search" aria-expanded="false" aria-label="상품검색">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="9.5"/><path d="m21 21 8 8"/></svg>
+      </button>
+      <a class="tool" href="/07_portfolio_site/tosokchon/improved/m/TocMember/my_cart/" aria-label="장바구니">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 11h22l1.5 15a3 3 0 0 1-3 3h-19a3 3 0 0 1-3-3zM11 14V8a5 5 0 0 1 10 0v6"/></svg>
+        <span class="badge-count" data-cart-count>2</span>
+      </a>
+      <button type="button" class="tool menu-button" data-toggle="gnb" aria-controls="gnb" aria-expanded="false" aria-label="메뉴">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8h24M4 16h24M4 24h24"/></svg>
+      </button>
+    </div>
+  </div>
+  <form id="search" class="search" role="search" action="/07_portfolio_site/tosokchon/improved/m/TocGoods/gList/0/" method="get">
+    <label for="searchValue">상품검색</label>
+    <input id="searchValue" name="searchValue" type="search" maxlength="80" placeholder="검색할 상품이름을 입력하세요" value="">
+    <button class="btn btn-dark">조회</button>
+  </form>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="wrap page">
+  <h1 class="page-title">주문서 작성</h1>
+    <form class="cart checkout" method="post" action="/07_portfolio_site/tosokchon/improved/m/TocPay/order_form/" data-checkout>
+    <input type="hidden" name="csrf_test_name" value="">    <div class="form">
+      <section><h2>주문상품</h2>
+        <ul class="order-lines">
+          <li><img src="/07_portfolio_site/tosokchon/uploads/goods/1220767974_DSC_0047.JPG" alt=""><span>토속된장 1kg</span><span>1개</span><b>20,000원</b></li>
+          <li><img src="/07_portfolio_site/tosokchon/uploads/goods/1298472413_cj1.jpg" alt=""><span>찌개용청국장 200g</span><span>1개</span><b>4,000원</b></li>
+        </ul></section>
+      <section><h2>구매자(주문자) 정보</h2>
+        <div class="field"><label for="om_name">구매자 이름 <i class="req" title="필수">*</i></label><div><input type="text" id="om_name" name="om_name" required maxlength="30" autocomplete="name" value="&#xAE40;&#xAE30;&#xD76C;"></div></div>        <div class="field"><label for="om_hp1">휴대전화 <i class="req" title="필수">*</i></label><div><span class="phone"><select id="om_hp1" name="om_hp1" required><option selected>010</option><option>011</option><option>016</option><option>017</option><option>018</option><option>019</option></select><span aria-hidden="true">-</span><input type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{3,4}" name="om_hp2" aria-label="&#xD734;&#xB300;&#xC804;&#xD654;&#x20;&#xAC00;&#xC6B4;&#xB370;" value="0000" required><span aria-hidden="true">-</span><input type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{3,4}" name="om_hp3" aria-label="&#xD734;&#xB300;&#xC804;&#xD654;&#x20;&#xB9C8;&#xC9C0;&#xB9C9;" value="1234" required></span></div></div>        <div class="field"><label for="om_tel1">일반전화</label><div><span class="phone"><select id="om_tel1" name="om_tel1"><option value="">선택</option><option>02</option><option>031</option><option>032</option><option>033</option><option selected>041</option><option>042</option><option>043</option><option>044</option><option>051</option><option>052</option><option>053</option><option>054</option><option>055</option><option>061</option><option>062</option><option>063</option><option>064</option><option>070</option><option>010</option><option>011</option><option>016</option><option>017</option><option>018</option><option>019</option></select><span aria-hidden="true">-</span><input type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{3,4}" name="om_tel2" aria-label="&#xC77C;&#xBC18;&#xC804;&#xD654;&#x20;&#xAC00;&#xC6B4;&#xB370;" value="000"><span aria-hidden="true">-</span><input type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{3,4}" name="om_tel3" aria-label="&#xC77C;&#xBC18;&#xC804;&#xD654;&#x20;&#xB9C8;&#xC9C0;&#xB9C9;" value="0000"></span></div></div>        <div class="field"><label for="om_email">이메일</label><div><input type="email" id="om_email" name="om_email" maxlength="100" autocomplete="email" value="kihee&#x40;example.com"></div></div>        <div class="address" data-address="om_">
+  <div class="field"><label for="om_zip">우편번호 <i class="req" title="필수">*</i></label><div><input type="text" id="om_zip" name="om_zip" required inputmode="numeric" maxlength="5" autocomplete="postal-code" value="32520"></div></div>  <button type="button" class="btn btn-small" data-postcode>우편번호검색</button>
+  <div class="field"><label for="om_road_adres">도로명주소 <i class="req" title="필수">*</i></label><div><input type="text" id="om_road_adres" name="om_road_adres" required maxlength="200" value="&#xCDA9;&#xB0A8;&#x20;&#xACF5;&#xC8FC;&#xC2DC;&#x20;&#xC0AC;&#xACE1;&#xBA74;&#x20;&#xC720;&#xAD6C;&#xB9C8;&#xACE1;&#xC0AC;&#xB85C;&#x20;1255"></div></div>  <div class="field"><label for="om_jibun_adres">지번주소</label><div><input type="text" id="om_jibun_adres" name="om_jibun_adres" maxlength="200" value="&#xCDA9;&#xB0A8;&#x20;&#xACF5;&#xC8FC;&#xC2DC;&#x20;&#xC0AC;&#xACE1;&#xBA74;&#x20;&#xC6B4;&#xC554;&#xB9AC;&#x20;548-11"></div></div>  <div class="field"><label for="om_detail_adres">상세주소 <i class="req" title="필수">*</i></label><div><input type="text" id="om_detail_adres" name="om_detail_adres" required maxlength="200" value="&#xD14C;&#xC2A4;&#xD2B8;&#x20;&#xC8FC;&#xC18C;"></div></div></div>
+      </section>
+      <section><h2>제품수령(수취인) 정보</h2>
+        <label class="check-label js-only"><input class="check" type="checkbox" data-same> 주문자 정보와 동일</label>
+        <div class="field"><label for="rcv_name">수취인 이름 <i class="req" title="필수">*</i></label><div><input type="text" id="rcv_name" name="rcv_name" required maxlength="30" value=""></div></div>        <div class="field"><label for="rcv_hp1">휴대전화 <i class="req" title="필수">*</i></label><div><span class="phone"><select id="rcv_hp1" name="rcv_hp1" required><option>010</option><option>011</option><option>016</option><option>017</option><option>018</option><option>019</option></select><span aria-hidden="true">-</span><input type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{3,4}" name="rcv_hp2" aria-label="&#xD734;&#xB300;&#xC804;&#xD654;&#x20;&#xAC00;&#xC6B4;&#xB370;" value="" required><span aria-hidden="true">-</span><input type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{3,4}" name="rcv_hp3" aria-label="&#xD734;&#xB300;&#xC804;&#xD654;&#x20;&#xB9C8;&#xC9C0;&#xB9C9;" value="" required></span></div></div>        <div class="field"><label for="rcv_tel1">일반전화</label><div><span class="phone"><select id="rcv_tel1" name="rcv_tel1"><option value="">선택</option><option>02</option><option>031</option><option>032</option><option>033</option><option>041</option><option>042</option><option>043</option><option>044</option><option>051</option><option>052</option><option>053</option><option>054</option><option>055</option><option>061</option><option>062</option><option>063</option><option>064</option><option>070</option><option>010</option><option>011</option><option>016</option><option>017</option><option>018</option><option>019</option></select><span aria-hidden="true">-</span><input type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{3,4}" name="rcv_tel2" aria-label="&#xC77C;&#xBC18;&#xC804;&#xD654;&#x20;&#xAC00;&#xC6B4;&#xB370;" value=""><span aria-hidden="true">-</span><input type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{3,4}" name="rcv_tel3" aria-label="&#xC77C;&#xBC18;&#xC804;&#xD654;&#x20;&#xB9C8;&#xC9C0;&#xB9C9;" value=""></span></div></div>        <div class="address" data-address="rcv_">
+  <div class="field"><label for="rcv_zip">우편번호 <i class="req" title="필수">*</i></label><div><input type="text" id="rcv_zip" name="rcv_zip" required inputmode="numeric" maxlength="5" autocomplete="postal-code" value=""></div></div>  <button type="button" class="btn btn-small" data-postcode>우편번호검색</button>
+  <div class="field"><label for="rcv_road_adres">도로명주소 <i class="req" title="필수">*</i></label><div><input type="text" id="rcv_road_adres" name="rcv_road_adres" required maxlength="200" value=""></div></div>  <div class="field"><label for="rcv_jibun_adres">지번주소</label><div><input type="text" id="rcv_jibun_adres" name="rcv_jibun_adres" maxlength="200" value=""></div></div>  <div class="field"><label for="rcv_detail_adres">상세주소 <i class="req" title="필수">*</i></label><div><input type="text" id="rcv_detail_adres" name="rcv_detail_adres" required maxlength="200" value=""></div></div></div>
+        <div class="field"><label for="memo">배송시 참고사항</label><div><textarea id="memo" name="memo" maxlength="500" rows="3"></textarea></div></div>      </section>
+      <section><h2>포인트 사용</h2>
+        <dl class="spec point-facts">
+          <div><dt>보유포인트</dt><dd>12,000 포인트 <small>10,000포인트 이상, 구매금액 10,000원 이상 사용 가능, 배송비 제외</small></dd></div>
+          <div><dt>사용포인트</dt><dd><label class="check-label"><input class="check" type="checkbox" name="use_point_yn" value="1" data-point-toggle="12000"> 포인트 사용</label> <b data-point-used>0</b> 포인트</dd></div>
+          <div><dt>사용 후 잔여</dt><dd><span data-point-rest="12000">12,000</span> 포인트</dd></div>
+        </dl>
+      </section>
+      <section><h2>결제 방법</h2>
+        <div class="pay" role="radiogroup" aria-label="결제 방법">
+          <label><input type="radio" name="pay_type" value="&#xBB34;&#xD1B5;&#xC7A5;&#xC785;&#xAE08;" required checked><span>무통장입금</span></label>
+          <label><input type="radio" name="pay_type" value="&#xC2E0;&#xC6A9;&#xCE74;&#xB4DC;&#xACB0;&#xC81C;" required><span>신용카드결제</span></label>
+          <label><input type="radio" name="pay_type" value="&#xC2E4;&#xC2DC;&#xAC04;&#xACC4;&#xC88C;&#xC774;&#xCCB4;" required><span>실시간계좌이체</span></label>
+        </div>
+        <div class="preview">
+          <p><span class="tag">예시</span> 결제대행사와 계약하면 추가할 수 있는 결제 방법입니다. 지금은 선택할 수 없습니다.</p>
+          <ul><li>카카오페이</li><li>네이버페이</li><li>가상계좌 <small>주문마다 전용 계좌, 입금 자동 확인</small></li></ul>
+        </div>
+                <div data-bank>
+          <p class="notice"><b>입금 계좌</b><br>농협중앙회 000-00-000000(시연용) (예금주 최성철, 마곡사토속촌)</p>
+          <div class="field"><label for="depositor">입금자명</label><div><input type="text" id="depositor" name="depositor" aria-describedby="depositor-hint" maxlength="30" value=""><p class="hint" id="depositor-hint">무통장입금을 선택하면 입력해 주세요.</p></div></div>        </div>
+      </section>
+      <section class="agree">
+  <div class="agree-text legal" tabindex="0" aria-label="&#xAC1C;&#xC778;&#xC815;&#xBCF4;&#x20;&#xC218;&#xC9D1;&#xB7;&#xC774;&#xC6A9;&#xB7;&#xC81C;&#xACF5; 내용"><h3>수집·이용 목적</h3>
+<p>주문 확인, 결제, 상품 배송, 주문 조회와 취소, 상담 답변</p>
+<h3>수집 항목</h3>
+<p>필수: 구매자 이름·휴대전화번호·주소, 주문 비밀번호(비회원), 수취인 이름·휴대전화번호·주소, 입금자 이름(무통장입금)<br>선택: 구매자 이메일, 배송시 참고사항, 구매자·수취인 일반전화번호</p>
+<h3>보유 및 이용 기간</h3>
+<p>계약 및 대금결제에 관한 기록으로서 5년 (전자상거래 등에서의 소비자보호에 관한 법률)</p>
+<h3>동의를 거부할 권리</h3>
+<p>동의를 거부할 수 있습니다. 필수 항목에 동의하지 않으면 주문할 수 없습니다.</p>
+</div>
+  <label class="check-label"><input class="check" type="checkbox" name="privacy_at" value="Y" required> <span><b>개인정보 수집·이용·제공</b>에 동의합니다.</span></label>
+  </section>
+    </div>
+    <div class="cart-summary">
+      <dl>
+        <div><dt>상품금액</dt><dd>24,000원</dd></div>
+        <div><dt>배송비</dt><dd>5,000원</dd></div>
+        <div class="is-total"><dt>결제금액</dt><dd><b data-payable data-base="24000" data-fee="5000">29,000</b>원</dd></div>
+      </dl>
+      <div class="points">
+        <p>회원 적립 예정 <b><span data-earn="2">480</span> 포인트</b></p>
+        <small>사용한 포인트를 뺀 구매금액의 2%가 적립됩니다. 포인트는 10,000포인트 이상 보유한 회원이 10,000원 이상 구매할 때 사용할 수 있습니다.</small>
+      </div>
+      <button class="btn btn-dark">결제하기</button>
+      <a class="btn" href="/07_portfolio_site/tosokchon/improved/m/TocGoods/gList/0/">취소(쇼핑 계속하기)</a>
+      <small>제주, 도서/산간지역은 배송료가 추가될 수 있습니다.</small>
+    </div>
+  </form>
+</div>
+</main>
+
+<footer class="footer">
+  <div class="footer-links">
+    <ul>
+      <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMain/intrcn/">회사소개</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMain/lc_contact/">오시는 길</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMain/privacy/"><strong>개인정보처리방침</strong></a></li>
+      <li><a href="/07_portfolio_site/tosokchon/improved/m/TocMain/agreement/">이용약관</a></li>
+      <li><a href="/07_portfolio_site/tosokchon/improved/m/TocBbs/faq/">자주 묻는 질문</a></li>
+      <li><a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=3070582039" target="_blank" rel="noopener">사업자 정보확인</a></li>
+    </ul>
+    <a class="to-top" href="#top">맨 위로 ↑</a>
+  </div>
+  <div class="footer-body">
+    <div>
+      <p class="footer-name">마곡사토속촌</p>
+      <address>
+        대표자 최성철 <i></i> 사업자등록번호 307-05-82039 <i></i> 통신판매업 신고번호 제2008-충남공주-0041호<br>
+        우)32520 충청남도 공주시 사곡면 유구마곡사로 1255 (운암리 548-11)<br>
+        팩스 041-841-5183 <i></i> <a href="mailto:csc610501@naver.com">csc610501@naver.com</a>
+      </address>
+      <p class="copyright">Copyright © 2008 마곡사토속촌. All rights reserved.</p>
+    </div>
+    <dl class="footer-help">
+      <div><dt>고객센터</dt><dd><a class="tel" href="tel:041-841-5181">041-841-5181</a>대량 구매 등 궁금한 점은 언제든지 연락 주세요.</dd></div>
+      <div><dt>입금 안내</dt><dd><b>농협중앙회 000-00-000000(시연용)</b>예금주 최성철(마곡사토속촌)<br>무통장입금 · 신용카드 · 계좌이체</dd></div>
+    </dl>
+    <img class="escrow" src="/07_portfolio_site/tosokchon/assets/img/kcp-escrow.jpg" alt="KCP 에스크로 안전한 전자상거래" loading="lazy">
+  </div>
+</footer>
+</body>
+</html>
