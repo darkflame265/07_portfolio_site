@@ -777,7 +777,7 @@
         font-weight: 600;
         z-index: 3;
       }
-      .cat-unity {
+      .cat-game {
         background: rgba(67, 56, 202, 0.85);
         color: #c7d2fe;
         border: 1px solid rgba(99, 102, 241, 0.4);
@@ -794,7 +794,7 @@
       }
 
       /* Thumb gradient backgrounds (fallback when no image) */
-      .thumb-unity {
+      .thumb-game {
         background: linear-gradient(
           145deg,
           #1e1b4b 0%,
@@ -1391,16 +1391,16 @@
 
       <div class="tabs-row reveal" id="tabsRow">
         <button class="tab-btn active" data-cat="all">
-          전체 <span class="tab-count" id="count-all">10</span>
+          전체 <span class="tab-count" id="count-all">9</span>
         </button>
         <button class="tab-btn" data-cat="web">
           Web <span class="tab-count" id="count-web">3</span>
         </button>
-        <button class="tab-btn" data-cat="unity">
-          Unity <span class="tab-count" id="count-unity">3</span>
+        <button class="tab-btn" data-cat="game">
+          게임 <span class="tab-count" id="count-game">3</span>
         </button>
         <button class="tab-btn" data-cat="ai">
-          AI <span class="tab-count" id="count-ai">4</span>
+          AI <span class="tab-count" id="count-ai">3</span>
         </button>
       </div>
 
@@ -1468,7 +1468,7 @@
           id: "heukgildong",
           title: "흑길동 : 대유쾌 마운틴",
           desc: '흑길동 캐릭터가 높은 곳을 향해 올라가는 "Only UP" 방식의 플랫포머 게임입니다.',
-          category: "unity",
+          category: "game",
           date: "2025.11.11",
           thumbnail: "site_Thumbnail/흑길동.png",
           links: {
@@ -1482,7 +1482,7 @@
           id: "wbc-survivor",
           title: "WBC Survivor",
           desc: "백혈구 캐릭터가 몰려오는 바이러스들을 물리치고 진화하며 생존하는 뱀파이어 서바이벌 방식의 게임입니다.",
-          category: "unity",
+          category: "game",
           date: "2025.10.03",
           thumbnail: "site_Thumbnail/wbc_survivor.png",
           links: {
@@ -1495,38 +1495,13 @@
           id: "cs-classroom",
           title: "컴퓨터 공학과 교실",
           desc: "블렌더를 이용하여 실제 강의실을 Unreal Engine으로 재현한 환경 아트 프로젝트입니다.",
-          category: "unity",
+          category: "game",
           date: "2025.06.18",
           thumbnail: "site_Thumbnail/컴퓨터공학과교실.png",
           links: {
             github: "https://github.com/darkflame265/blenderCNSU",
             video:
               "https://www.loom.com/share/906625e4359f41b7a95c7f810421d251",
-          },
-        },
-        {
-          id: "world-hardest-game",
-          title: "python_theWorldHardestGame",
-          desc: "세상에서 제일 어려운 게임을 Python으로 재현한 클론 게임 프로젝트입니다.",
-          category: "ai",
-          date: "2024.11.27",
-          thumbnail: "site_Thumbnail/theworldhardestgame.png",
-          links: {
-            github:
-              "https://github.com/darkflame265/python_theWorldHardestGame",
-          },
-        },
-        {
-          id: "shooter-game-ai",
-          title: "shooter_game_AI",
-          desc: "PPO 강화학습 기반 슈터 게임 AI입니다. 벡터 기반 MLP 학습으로 준수한 회피 및 사격 성능을 보입니다.",
-          category: "ai",
-          date: "2026.01.21",
-          thumbnail: "site_Thumbnail/04_shooter_game_ai.png",
-          links: {
-            github:
-              "https://github.com/darkflame265/04_shooter_game_ai/tree/main",
-            video: "https://vimeo.com/1157447669",
           },
         },
         {
@@ -1594,7 +1569,7 @@
     ─────────────────────────────────── */
       function createCard(p) {
         const catLabel = {
-          unity: "Unity",
+          game: "게임",
           ai: "AI",
           web: "Web",
         }[p.category];
@@ -1657,7 +1632,7 @@
       }
 
       function updateProjectCounts() {
-        const counts = { all: PROJECTS.length, unity: 0, ai: 0, web: 0 };
+        const counts = { all: PROJECTS.length, web: 0, game: 0, ai: 0 };
         PROJECTS.forEach((project) => counts[project.category]++);
         Object.entries(counts).forEach(([category, count]) => {
           document.getElementById(`count-${category}`).textContent = count;
