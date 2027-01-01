@@ -1565,6 +1565,17 @@
             video: "https://youtu.be/kXp-GfMFwUs",
           },
         },
+        {
+          id: "apple-game-ai",
+          title: "사과게임 풀이 AI",
+          desc: "학습 없이 탐색만으로 사과게임을 푸는 AI입니다. 판의 84%는 만점이 불가능함을 밝히고, 가능한 판을 찾아 1.5초 만에 만점을 냈습니다.",
+          category: "ai",
+          date: "2027.01.01",
+          thumbnail: "site_Thumbnail/02_apple_game_ai.webp",
+          links: {
+            video: "https://youtube.com/shorts/IX-udferc6M",
+          },
+        },
       ];
 
       /* ───────────────────────────────────
@@ -1634,7 +1645,6 @@
           cat === "all" ? PROJECTS : PROJECTS.filter((p) => p.category === cat);
         const sorted = [...filtered].sort(
           (a, b) =>
-            (b.category === "web") - (a.category === "web") ||
             Number(b.date.replaceAll(".", "")) -
             Number(a.date.replaceAll(".", "")),
         );
